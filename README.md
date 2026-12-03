@@ -41,3 +41,5 @@ Lo script che il cronjob esegue compie per ciascun alert le seguenti azioni:
 * Se la condizione è vera, invia una mail ai destinatari impostati nell'alert con oggetto e testo definiti nell'alert e con la lista dei primi 30 risultati ottenuti, salva poi il timestamp di esecuzione e la mail in database
 
 Cliccando sul link 'Reset' presente nella lista degli alert è possibile azzerare il timestamp e forzare quindi il controllo al successivo passaggio del cronjob
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
